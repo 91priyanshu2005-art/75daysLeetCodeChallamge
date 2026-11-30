@@ -138,6 +138,7 @@
 | [0459-repeated-substring-pattern](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0796-rotate-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1768-merge-strings-alternately) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/2606-find-the-substring-with-maximum-cost) |
@@ -296,6 +297,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
