@@ -70,6 +70,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0567-permutation-in-string) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
 | [2606-find-the-substring-with-maximum-cost](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/2606-find-the-substring-with-maximum-cost) |
 ## Binary Search
@@ -114,6 +115,7 @@
 | [0344-reverse-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0680-valid-palindrome-ii) |
 | [0905-sort-array-by-parity](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0922-sort-array-by-parity-ii) |
@@ -139,6 +141,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0796-rotate-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -277,6 +280,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0567-permutation-in-string) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Trie
