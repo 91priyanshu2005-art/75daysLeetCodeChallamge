@@ -153,6 +153,7 @@
 | [0048-rotate-image](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0189-rotate-array) |
+| [0326-power-of-three](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0509-fibonacci-number) |
@@ -173,6 +174,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0326-power-of-three](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
