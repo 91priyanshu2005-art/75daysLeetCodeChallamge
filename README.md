@@ -158,6 +158,7 @@
 | [0367-valid-perfect-square](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0779-k-th-symbol-in-grammar) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Dynamic Programming
 |  |
@@ -178,6 +179,7 @@
 | [0326-power-of-three](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0779-k-th-symbol-in-grammar) |
 ## Memoization
 |  |
 | ------- |
@@ -296,6 +298,7 @@
 | ------- |
 | [0342-power-of-four](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0389-find-the-difference) |
+| [0779-k-th-symbol-in-grammar](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0779-k-th-symbol-in-grammar) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
