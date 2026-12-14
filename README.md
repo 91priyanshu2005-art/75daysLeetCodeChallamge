@@ -136,6 +136,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0394-decode-string) |
 | [0409-longest-palindrome](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0451-sort-characters-by-frequency) |
@@ -178,6 +179,7 @@
 | ------- |
 | [0326-power-of-three](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0779-k-th-symbol-in-grammar) |
 ## Memoization
@@ -327,4 +329,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Stack
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
