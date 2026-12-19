@@ -8,7 +8,7 @@ class Solution {
 
         return result;
     }
-    void backtrack(int[] nums, int index,List<Integer> arr, List<List<Integer>> result) {//helps generate all possible subsets recursively.
+    void backtrack(int[] nums, int index,List<Integer> arr/*store current subset*/, List<List<Integer>> result)/*strore all the subset */ {//helps generate all possible subsets recursively.
         // Store current subset
         result.add(new ArrayList<>(arr));
         // Try all remaining elements
