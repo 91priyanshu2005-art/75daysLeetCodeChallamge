@@ -18,6 +18,7 @@
 | [0054-spiral-matrix](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0152-maximum-product-subarray) |
@@ -298,6 +299,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0389-find-the-difference) |
 | [0779-k-th-symbol-in-grammar](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0779-k-th-symbol-in-grammar) |
@@ -333,4 +335,8 @@
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0394-decode-string) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/91priyanshu2005-art/75daysLeetCodeChallamge/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
